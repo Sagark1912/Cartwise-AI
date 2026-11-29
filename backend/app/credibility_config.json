@@ -1,0 +1,36 @@
+{
+  "_about": "Review credibility thresholds and signal weights. Calibrated against tests/data/reviews_labelled.json; change them and re-run the tests. Scores are evidence tallies, not probabilities.",
+  "version": 2,
+  "genuine_min_score": 2,
+  "suspicious_max_score": -2,
+  "suspicious_min_distinct_negative_signals": 2,
+  "near_duplicate_jaccard": 0.6,
+  "near_duplicate_min_words": 6,
+  "burst_window_days": 3,
+  "burst_min_reviews": 5,
+  "burst_min_share": 0.3,
+  "burst_min_dated_reviews": 10,
+  "launch_window_days": 14,
+  "sale_periods": [
+    {"name": "Republic Day sales", "from": "01-15", "to": "01-31"},
+    {"name": "Amazon Prime Day / summer sales", "from": "07-08", "to": "07-25"},
+    {"name": "Festive sales (Big Billion Days / Great Indian Festival)", "from": "09-20", "to": "11-05"}
+  ],
+  "weights": {
+    "verified_purchase": 2,
+    "not_verified_where_others_are": -1,
+    "specific_details": 1,
+    "time_of_use": 1,
+    "balanced": 1,
+    "detailed": 1,
+    "reviewer_history": 1,
+    "helpful_votes": 1,
+    "exact_duplicate": -3,
+    "near_duplicate": -2,
+    "cross_platform_copy": -1,
+    "promotional_no_detail": -2,
+    "burst_short": -1,
+    "rating_text_mismatch": -1,
+    "excessive_caps_or_exclamation": -1
+  }
+}

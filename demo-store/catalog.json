@@ -1,0 +1,2263 @@
+{
+ "generated_for": "2026-11-28",
+ "stores": {
+  "shopkart-demo": {
+   "name": "ShopKart",
+   "color": "#2f6fed"
+  },
+  "buybazaar-demo": {
+   "name": "BuyBazaar",
+   "color": "#e2552b"
+  }
+ },
+ "listings": [
+  {
+   "product": "sp300",
+   "store": "shopkart-demo",
+   "slug": "sonix-pulse-300",
+   "title": "Sonix Pulse 300 Wireless Bluetooth Headphones (SP-300), Black",
+   "price": 1999,
+   "delivery_fee": 0,
+   "delivery_days": 2,
+   "seller": "ShopKart Retail",
+   "seller_rating": 4.6,
+   "rating": 4.2,
+   "brand": "Sonix",
+   "model": "SP-300",
+   "category": "headphones",
+   "currency": "INR",
+   "url": "http://localhost:8000/demo-store/shopkart-demo/sonix-pulse-300.html",
+   "reviews": [
+    {
+     "author": "Rohan",
+     "rating": 2,
+     "text": "Second pair I have owned. Sound is average, the bass gets muddy at high volume. Mic is poor on calls when it is windy outside. Delivery was on time.",
+     "date": "2026-08-23",
+     "helpful": 6
+    },
+    {
+     "author": "Kabir",
+     "rating": 2,
+     "text": "Bought these last month. Sound is average, the bass gets muddy at high volume. Mic is poor on calls when it is windy outside. Overall happy.",
+     "date": "2026-10-29",
+     "helpful": 14
+    },
+    {
+     "author": "Riya",
+     "rating": 4,
+     "text": "Battery easily lasts a full week of daily commuting. Comfortable ear cushions, no pain even after long use.",
+     "date": "2026-10-28",
+     "helpful": 28
+    },
+    {
+     "author": "Vikram",
+     "rating": 5,
+     "text": "My brother recommended them. Battery easily lasts a full week of daily commuting. Very light and comfortable, I wear them for hours on the bus. Not sure I would recommend.",
+     "date": "2026-11-06",
+     "helpful": 13
+    },
+    {
+     "author": "Aditya",
+     "rating": 3,
+     "text": "Using them for three weeks now. Decent headphones for the price but sound is just okay. Would buy again.",
+     "date": "2026-11-13",
+     "helpful": 22
+    },
+    {
+     "author": "Meera",
+     "rating": 2,
+     "text": "Replaced my old pair with these. Mic is poor on calls when it is windy outside. Sound is average, the bass gets muddy at high volume.",
+     "date": "2026-10-08",
+     "helpful": 5
+    },
+    {
+     "author": "Kabir",
+     "rating": 5,
+     "text": "Pairs quickly with my phone and laptop. Comfortable ear cushions, no pain even after long use. Delivery was on time.",
+     "date": "2026-11-20",
+     "helpful": 42
+    },
+    {
+     "author": "Vikram",
+     "rating": 4,
+     "text": "Using them for three weeks now. Great value for the price, does everything I need. Battery easily lasts a full week of daily commuting.",
+     "date": "2026-09-28",
+     "helpful": 40
+    },
+    {
+     "author": "Kabir",
+     "rating": 2,
+     "text": "Second pair I have owned. Build feels plasticky, the hinge creaks. Sound quality is flat, not for serious music lovers. Packaging was fine.",
+     "date": "2026-09-09",
+     "helpful": 40
+    },
+    {
+     "author": "Vikram",
+     "rating": 4,
+     "text": "Replaced my old pair with these. Pairs quickly with my phone and laptop. Very light and comfortable, I wear them for hours on the bus.",
+     "date": "2026-09-05",
+     "helpful": 44
+    },
+    {
+     "author": "Karan",
+     "rating": 4,
+     "text": "Second pair I have owned. Pairs quickly with my phone and laptop. Great value for the price, does everything I need. Overall happy.",
+     "date": "2026-10-05",
+     "helpful": 17
+    },
+    {
+     "author": "Aditya",
+     "rating": 4,
+     "text": "Comfortable ear cushions, no pain even after long use. Great value for the price, does everything I need.",
+     "date": "2026-08-04",
+     "helpful": 58
+    },
+    {
+     "author": "Meera",
+     "rating": 5,
+     "text": "Using them for three weeks now. Very light and comfortable, I wear them for hours on the bus. Comfortable ear cushions, no pain even after long use. Overall happy.",
+     "date": "2026-11-06",
+     "helpful": 40
+    },
+    {
+     "author": "Aditya",
+     "rating": 5,
+     "text": "Using them for three weeks now. Pairs quickly with my phone and laptop. The 40 hour battery claim is real, charged it once in ten days.",
+     "date": "2026-09-10",
+     "helpful": 29
+    }
+   ],
+   "history": [
+    [
+     "2026-09-29",
+     2199
+    ],
+    [
+     "2026-09-30",
+     2199
+    ],
+    [
+     "2026-10-01",
+     2199
+    ],
+    [
+     "2026-10-02",
+     2219
+    ],
+    [
+     "2026-10-03",
+     2219
+    ],
+    [
+     "2026-10-04",
+     2219
+    ],
+    [
+     "2026-10-05",
+     2219
+    ],
+    [
+     "2026-10-06",
+     2219
+    ],
+    [
+     "2026-10-07",
+     2119
+    ],
+    [
+     "2026-10-08",
+     2119
+    ],
+    [
+     "2026-10-09",
+     2119
+    ],
+    [
+     "2026-10-10",
+     2119
+    ],
+    [
+     "2026-10-11",
+     2119
+    ],
+    [
+     "2026-10-12",
+     2119
+    ],
+    [
+     "2026-10-13",
+     2119
+    ],
+    [
+     "2026-10-14",
+     2119
+    ],
+    [
+     "2026-10-15",
+     2119
+    ],
+    [
+     "2026-10-16",
+     2119
+    ],
+    [
+     "2026-10-17",
+     2119
+    ],
+    [
+     "2026-10-18",
+     2119
+    ],
+    [
+     "2026-10-19",
+     2119
+    ],
+    [
+     "2026-10-20",
+     2119
+    ],
+    [
+     "2026-10-21",
+     2119
+    ],
+    [
+     "2026-10-22",
+     2119
+    ],
+    [
+     "2026-10-23",
+     2119
+    ],
+    [
+     "2026-10-24",
+     2089
+    ],
+    [
+     "2026-10-25",
+     2289
+    ],
+    [
+     "2026-10-26",
+     2289
+    ],
+    [
+     "2026-10-27",
+     2289
+    ],
+    [
+     "2026-10-28",
+     2289
+    ],
+    [
+     "2026-10-29",
+     2269
+    ],
+    [
+     "2026-10-30",
+     2269
+    ],
+    [
+     "2026-10-31",
+     2139
+    ],
+    [
+     "2026-11-01",
+     2229
+    ],
+    [
+     "2026-11-02",
+     2229
+    ],
+    [
+     "2026-11-03",
+     2229
+    ],
+    [
+     "2026-11-04",
+     2229
+    ],
+    [
+     "2026-11-05",
+     2229
+    ],
+    [
+     "2026-11-06",
+     2229
+    ],
+    [
+     "2026-11-07",
+     2229
+    ],
+    [
+     "2026-11-08",
+     2229
+    ],
+    [
+     "2026-11-09",
+     2229
+    ],
+    [
+     "2026-11-10",
+     2229
+    ],
+    [
+     "2026-11-11",
+     2229
+    ],
+    [
+     "2026-11-12",
+     2229
+    ],
+    [
+     "2026-11-13",
+     2229
+    ],
+    [
+     "2026-11-14",
+     2229
+    ],
+    [
+     "2026-11-15",
+     2229
+    ],
+    [
+     "2026-11-16",
+     2229
+    ],
+    [
+     "2026-11-17",
+     2229
+    ],
+    [
+     "2026-11-18",
+     2229
+    ],
+    [
+     "2026-11-19",
+     2229
+    ],
+    [
+     "2026-11-20",
+     2229
+    ],
+    [
+     "2026-11-21",
+     2229
+    ],
+    [
+     "2026-11-22",
+     2229
+    ],
+    [
+     "2026-11-23",
+     2229
+    ],
+    [
+     "2026-11-24",
+     2189
+    ],
+    [
+     "2026-11-25",
+     2189
+    ],
+    [
+     "2026-11-26",
+     2189
+    ],
+    [
+     "2026-11-27",
+     2189
+    ],
+    [
+     "2026-11-28",
+     1999
+    ]
+   ],
+   "rating_count": 14
+  },
+  {
+   "product": "sp300",
+   "store": "buybazaar-demo",
+   "slug": "sonix-sp300-over-ear",
+   "title": "SONIX Pulse300 Over Ear Headphone SP300 with 40H Battery",
+   "price": 1849,
+   "delivery_fee": 49,
+   "delivery_days": 5,
+   "seller": "AudioHub",
+   "seller_rating": 4.1,
+   "rating": 4.1,
+   "brand": "Sonix",
+   "model": "SP-300",
+   "category": "headphones",
+   "currency": "INR",
+   "url": "http://localhost:8000/demo-store/buybazaar-demo/sonix-sp300-over-ear.html",
+   "reviews": [
+    {
+     "author": "Anaya",
+     "rating": 5,
+     "text": "Replaced my old pair with these. Very light and comfortable, I wear them for hours on the bus. Great value for the price, does everything I need. Delivery was on time.",
+     "date": "2026-11-09",
+     "helpful": 46
+    },
+    {
+     "author": "Riya",
+     "rating": 3,
+     "text": "Second pair I have owned. Decent headphones for the price but sound is just okay.",
+     "date": "2026-11-01",
+     "helpful": 6
+    },
+    {
+     "author": "Diya",
+     "rating": 5,
+     "text": "My brother recommended them. The 40 hour battery claim is real, charged it once in ten days. Great value for the price, does everything I need.",
+     "date": "2026-08-31",
+     "helpful": 41
+    },
+    {
+     "author": "Karan",
+     "rating": 3,
+     "text": "Bought these last month. Decent headphones for the price but sound is just okay.",
+     "date": "2026-08-15",
+     "helpful": 55
+    },
+    {
+     "author": "Riya",
+     "rating": 5,
+     "text": "Replaced my old pair with these. Very light and comfortable, I wear them for hours on the bus. Pairs quickly with my phone and laptop. Think before buying.",
+     "date": "2026-11-02",
+     "helpful": 17
+    },
+    {
+     "author": "Anaya",
+     "rating": 5,
+     "text": "Using them for three weeks now. Battery easily lasts a full week of daily commuting. The 40 hour battery claim is real, charged it once in ten days. Overall happy.",
+     "date": "2026-08-10",
+     "helpful": 0
+    },
+    {
+     "author": "Aarav",
+     "rating": 4,
+     "text": "Got them in a sale. Very light and comfortable, I wear them for hours on the bus. The 40 hour battery claim is real, charged it once in ten days.",
+     "date": "2026-10-07",
+     "helpful": 16
+    },
+    {
+     "author": "Anaya",
+     "rating": 3,
+     "text": "Gifted to myself after exams. Decent headphones for the price but sound is just okay.",
+     "date": "2026-09-02",
+     "helpful": 45
+    },
+    {
+     "author": "Siddharth",
+     "rating": 4,
+     "text": "Great value for the price, does everything I need. Battery easily lasts a full week of daily commuting.",
+     "date": "2026-07-31",
+     "helpful": 54
+    },
+    {
+     "author": "Kabir",
+     "rating": 4,
+     "text": "Got them in a sale. Battery easily lasts a full week of daily commuting. Comfortable ear cushions, no pain even after long use. Would buy again.",
+     "date": "2026-08-31",
+     "helpful": 55
+    },
+    {
+     "author": "Karan",
+     "rating": 2,
+     "text": "Sound quality is flat, not for serious music lovers. Mic is poor on calls when it is windy outside.",
+     "date": "2026-10-23",
+     "helpful": 13
+    },
+    {
+     "author": "Neha",
+     "rating": 2,
+     "text": "My brother recommended them. Mic is poor on calls when it is windy outside. Sound is average, the bass gets muddy at high volume. Think before buying.",
+     "date": "2026-09-28",
+     "helpful": 20
+    },
+    {
+     "author": "Vikram",
+     "rating": 2,
+     "text": "Second pair I have owned. Sound is average, the bass gets muddy at high volume. Sound quality is flat, not for serious music lovers.",
+     "date": "2026-11-09",
+     "helpful": 59
+    },
+    {
+     "author": "Farhan",
+     "rating": 5,
+     "text": "Gifted to myself after exams. Battery easily lasts a full week of daily commuting. Very light and comfortable, I wear them for hours on the bus. Think before buying.",
+     "date": "2026-08-11",
+     "helpful": 34
+    }
+   ],
+   "history": [
+    [
+     "2026-09-29",
+     2049
+    ],
+    [
+     "2026-09-30",
+     2049
+    ],
+    [
+     "2026-10-01",
+     2049
+    ],
+    [
+     "2026-10-02",
+     2049
+    ],
+    [
+     "2026-10-03",
+     2099
+    ],
+    [
+     "2026-10-04",
+     2099
+    ],
+    [
+     "2026-10-05",
+     2099
+    ],
+    [
+     "2026-10-06",
+     2099
+    ],
+    [
+     "2026-10-07",
+     2099
+    ],
+    [
+     "2026-10-08",
+     1879
+    ],
+    [
+     "2026-10-09",
+     1879
+    ],
+    [
+     "2026-10-10",
+     1879
+    ],
+    [
+     "2026-10-11",
+     1879
+    ],
+    [
+     "2026-10-12",
+     1879
+    ],
+    [
+     "2026-10-13",
+     1879
+    ],
+    [
+     "2026-10-14",
+     1879
+    ],
+    [
+     "2026-10-15",
+     1879
+    ],
+    [
+     "2026-10-16",
+     1879
+    ],
+    [
+     "2026-10-17",
+     1879
+    ],
+    [
+     "2026-10-18",
+     1879
+    ],
+    [
+     "2026-10-19",
+     1969
+    ],
+    [
+     "2026-10-20",
+     1969
+    ],
+    [
+     "2026-10-21",
+     2079
+    ],
+    [
+     "2026-10-22",
+     2079
+    ],
+    [
+     "2026-10-23",
+     2079
+    ],
+    [
+     "2026-10-24",
+     2079
+    ],
+    [
+     "2026-10-25",
+     2079
+    ],
+    [
+     "2026-10-26",
+     2079
+    ],
+    [
+     "2026-10-27",
+     1869
+    ],
+    [
+     "2026-10-28",
+     1869
+    ],
+    [
+     "2026-10-29",
+     1869
+    ],
+    [
+     "2026-10-30",
+     1869
+    ],
+    [
+     "2026-10-31",
+     1869
+    ],
+    [
+     "2026-11-01",
+     1869
+    ],
+    [
+     "2026-11-02",
+     1869
+    ],
+    [
+     "2026-11-03",
+     1869
+    ],
+    [
+     "2026-11-04",
+     1869
+    ],
+    [
+     "2026-11-05",
+     1869
+    ],
+    [
+     "2026-11-06",
+     1869
+    ],
+    [
+     "2026-11-07",
+     1869
+    ],
+    [
+     "2026-11-08",
+     1869
+    ],
+    [
+     "2026-11-09",
+     1869
+    ],
+    [
+     "2026-11-10",
+     1869
+    ],
+    [
+     "2026-11-11",
+     2079
+    ],
+    [
+     "2026-11-12",
+     2079
+    ],
+    [
+     "2026-11-13",
+     2079
+    ],
+    [
+     "2026-11-14",
+     2079
+    ],
+    [
+     "2026-11-15",
+     2079
+    ],
+    [
+     "2026-11-16",
+     2079
+    ],
+    [
+     "2026-11-17",
+     2079
+    ],
+    [
+     "2026-11-18",
+     2079
+    ],
+    [
+     "2026-11-19",
+     2079
+    ],
+    [
+     "2026-11-20",
+     2079
+    ],
+    [
+     "2026-11-21",
+     2069
+    ],
+    [
+     "2026-11-22",
+     2069
+    ],
+    [
+     "2026-11-23",
+     2069
+    ],
+    [
+     "2026-11-24",
+     2069
+    ],
+    [
+     "2026-11-25",
+     2069
+    ],
+    [
+     "2026-11-26",
+     2069
+    ],
+    [
+     "2026-11-27",
+     2069
+    ],
+    [
+     "2026-11-28",
+     1849
+    ]
+   ],
+   "rating_count": 14
+  },
+  {
+   "product": "ax9",
+   "store": "shopkart-demo",
+   "slug": "aurora-studio-x9",
+   "title": "Aurora Studio X9 Over-Ear Hi-Res Headphones (AX9)",
+   "price": 12499,
+   "delivery_fee": 0,
+   "delivery_days": 3,
+   "seller": "ShopKart Retail",
+   "seller_rating": 4.6,
+   "rating": 4.6,
+   "brand": "Aurora",
+   "model": "AX9",
+   "category": "headphones",
+   "currency": "INR",
+   "url": "http://localhost:8000/demo-store/shopkart-demo/aurora-studio-x9.html",
+   "reviews": [
+    {
+     "author": "Arjun",
+     "rating": 1,
+     "text": "Replaced my old pair with these. Expensive, the price is hard to justify for casual use. Battery only lasts about 20 hours, I charge it often. Delivery was on time.",
+     "date": "2026-08-13",
+     "helpful": 58
+    },
+    {
+     "author": "Aditya",
+     "rating": 4,
+     "text": "Bought these last month. Premium build, metal headband feels sturdy and durable. Wide soundstage and tight bass, studio quality sound. Delivery was on time.",
+     "date": "2026-10-14",
+     "helpful": 17
+    },
+    {
+     "author": "Anaya",
+     "rating": 2,
+     "text": "Heavy for commuting, my neck hurts after a long trip. Battery only lasts about 20 hours, I charge it often.",
+     "date": "2026-10-14",
+     "helpful": 60
+    },
+    {
+     "author": "Siddharth",
+     "rating": 5,
+     "text": "Ordered after reading reviews. Plush cushions, very comfortable for long listening sessions. Premium build, metal headband feels sturdy and durable.",
+     "date": "2026-11-11",
+     "helpful": 24
+    },
+    {
+     "author": "Siddharth",
+     "rating": 1,
+     "text": "My brother recommended them. Battery only lasts about 20 hours, I charge it often. The case is bulky and does not fit in my bag. Overall happy.",
+     "date": "2026-08-14",
+     "helpful": 34
+    },
+    {
+     "author": "Karan",
+     "rating": 2,
+     "text": "Using them for three weeks now. Battery only lasts about 20 hours, I charge it often. The case is bulky and does not fit in my bag. Not sure I would recommend.",
+     "date": "2026-09-02",
+     "helpful": 54
+    },
+    {
+     "author": "Karan",
+     "rating": 5,
+     "text": "Premium build, metal headband feels sturdy and durable. Best sound I have owned, worth every rupee for music.",
+     "date": "2026-10-05",
+     "helpful": 44
+    },
+    {
+     "author": "Isha",
+     "rating": 5,
+     "text": "Wide soundstage and tight bass, studio quality sound. Clear vocals and excellent instrument separation.",
+     "date": "2026-09-08",
+     "helpful": 36
+    },
+    {
+     "author": "Riya",
+     "rating": 5,
+     "text": "Gifted to myself after exams. Best sound I have owned, worth every rupee for music. Sound is incredibly detailed, I hear things in songs I never noticed. Delivery was on time.",
+     "date": "2026-08-17",
+     "helpful": 37
+    },
+    {
+     "author": "Siddharth",
+     "rating": 2,
+     "text": "Replaced my old pair with these. Heavy for commuting, my neck hurts after a long trip. Battery only lasts about 20 hours, I charge it often. Delivery was on time.",
+     "date": "2026-09-26",
+     "helpful": 50
+    },
+    {
+     "author": "Neha",
+     "rating": 3,
+     "text": "Amazing sound but heavy and the battery could be better. Would buy again.",
+     "date": "2026-09-21",
+     "helpful": 42
+    },
+    {
+     "author": "Sana",
+     "rating": 1,
+     "text": "Heavy for commuting, my neck hurts after a long trip. Expensive, the price is hard to justify for casual use. Packaging was fine.",
+     "date": "2026-08-14",
+     "helpful": 12
+    },
+    {
+     "author": "Farhan",
+     "rating": 5,
+     "text": "Sound is incredibly detailed, I hear things in songs I never noticed. Wide soundstage and tight bass, studio quality sound. Would buy again.",
+     "date": "2026-10-03",
+     "helpful": 56
+    },
+    {
+     "author": "Aditya",
+     "rating": 2,
+     "text": "My brother recommended them. Battery only lasts about 20 hours, I charge it often. Heavy for commuting, my neck hurts after a long trip.",
+     "date": "2026-10-25",
+     "helpful": 9
+    }
+   ],
+   "history": [
+    [
+     "2026-09-29",
+     13499
+    ],
+    [
+     "2026-09-30",
+     13669
+    ],
+    [
+     "2026-10-01",
+     13669
+    ],
+    [
+     "2026-10-02",
+     13009
+    ],
+    [
+     "2026-10-03",
+     13009
+    ],
+    [
+     "2026-10-04",
+     13009
+    ],
+    [
+     "2026-10-05",
+     13009
+    ],
+    [
+     "2026-10-06",
+     12649
+    ],
+    [
+     "2026-10-07",
+     12649
+    ],
+    [
+     "2026-10-08",
+     12649
+    ],
+    [
+     "2026-10-09",
+     12649
+    ],
+    [
+     "2026-10-10",
+     12649
+    ],
+    [
+     "2026-10-11",
+     12649
+    ],
+    [
+     "2026-10-12",
+     12649
+    ],
+    [
+     "2026-10-13",
+     12649
+    ],
+    [
+     "2026-10-14",
+     12649
+    ],
+    [
+     "2026-10-15",
+     12649
+    ],
+    [
+     "2026-10-16",
+     12649
+    ],
+    [
+     "2026-10-17",
+     12649
+    ],
+    [
+     "2026-10-18",
+     12649
+    ],
+    [
+     "2026-10-19",
+     12649
+    ],
+    [
+     "2026-10-20",
+     12649
+    ],
+    [
+     "2026-10-21",
+     12649
+    ],
+    [
+     "2026-10-22",
+     12649
+    ],
+    [
+     "2026-10-23",
+     12649
+    ],
+    [
+     "2026-10-24",
+     12649
+    ],
+    [
+     "2026-10-25",
+     12649
+    ],
+    [
+     "2026-10-26",
+     12649
+    ],
+    [
+     "2026-10-27",
+     12649
+    ],
+    [
+     "2026-10-28",
+     12649
+    ],
+    [
+     "2026-10-29",
+     12649
+    ],
+    [
+     "2026-10-30",
+     12729
+    ],
+    [
+     "2026-10-31",
+     12729
+    ],
+    [
+     "2026-11-01",
+     12729
+    ],
+    [
+     "2026-11-02",
+     12729
+    ],
+    [
+     "2026-11-03",
+     12729
+    ],
+    [
+     "2026-11-04",
+     12729
+    ],
+    [
+     "2026-11-05",
+     12729
+    ],
+    [
+     "2026-11-06",
+     12729
+    ],
+    [
+     "2026-11-07",
+     12969
+    ],
+    [
+     "2026-11-08",
+     12969
+    ],
+    [
+     "2026-11-09",
+     12969
+    ],
+    [
+     "2026-11-10",
+     12969
+    ],
+    [
+     "2026-11-11",
+     12969
+    ],
+    [
+     "2026-11-12",
+     12969
+    ],
+    [
+     "2026-11-13",
+     12969
+    ],
+    [
+     "2026-11-14",
+     12969
+    ],
+    [
+     "2026-11-15",
+     12969
+    ],
+    [
+     "2026-11-16",
+     12969
+    ],
+    [
+     "2026-11-17",
+     12969
+    ],
+    [
+     "2026-11-18",
+     12859
+    ],
+    [
+     "2026-11-19",
+     12859
+    ],
+    [
+     "2026-11-20",
+     12859
+    ],
+    [
+     "2026-11-21",
+     12859
+    ],
+    [
+     "2026-11-22",
+     12859
+    ],
+    [
+     "2026-11-23",
+     12859
+    ],
+    [
+     "2026-11-24",
+     12859
+    ],
+    [
+     "2026-11-25",
+     12859
+    ],
+    [
+     "2026-11-26",
+     12859
+    ],
+    [
+     "2026-11-27",
+     12859
+    ],
+    [
+     "2026-11-28",
+     12499
+    ]
+   ],
+   "rating_count": 14
+  },
+  {
+   "product": "ax9",
+   "store": "buybazaar-demo",
+   "slug": "aurora-ax9-studio",
+   "title": "Aurora AX9 Studio X9 Wireless Headphones - Hi-Res Audio",
+   "price": 11990,
+   "delivery_fee": 0,
+   "delivery_days": 4,
+   "seller": "Aurora Official",
+   "seller_rating": 4.8,
+   "rating": 4.7,
+   "brand": "Aurora",
+   "model": "AX9",
+   "category": "headphones",
+   "currency": "INR",
+   "url": "http://localhost:8000/demo-store/buybazaar-demo/aurora-ax9-studio.html",
+   "reviews": [
+    {
+     "author": "Isha",
+     "rating": 5,
+     "text": "Sound is incredibly detailed, I hear things in songs I never noticed. Plush cushions, very comfortable for long listening sessions.",
+     "date": "2026-08-10",
+     "helpful": 29
+    },
+    {
+     "author": "Kabir",
+     "rating": 3,
+     "text": "My brother recommended them. Amazing sound but heavy and the battery could be better. Overall happy.",
+     "date": "2026-09-04",
+     "helpful": 27
+    },
+    {
+     "author": "Karan",
+     "rating": 4,
+     "text": "Gifted to myself after exams. Plush cushions, very comfortable for long listening sessions. Wide soundstage and tight bass, studio quality sound.",
+     "date": "2026-10-29",
+     "helpful": 29
+    },
+    {
+     "author": "Tanvi",
+     "rating": 5,
+     "text": "Gifted to myself after exams. Plush cushions, very comfortable for long listening sessions. Premium build, metal headband feels sturdy and durable. Would buy again.",
+     "date": "2026-11-23",
+     "helpful": 47
+    },
+    {
+     "author": "Aarav",
+     "rating": 5,
+     "text": "Using them for three weeks now. Premium build, metal headband feels sturdy and durable. Wide soundstage and tight bass, studio quality sound. Overall happy.",
+     "date": "2026-10-25",
+     "helpful": 12
+    },
+    {
+     "author": "Arjun",
+     "rating": 1,
+     "text": "Replaced my old pair with these. Battery only lasts about 20 hours, I charge it often. Expensive, the price is hard to justify for casual use. Would buy again.",
+     "date": "2026-09-27",
+     "helpful": 44
+    },
+    {
+     "author": "Neha",
+     "rating": 1,
+     "text": "Battery only lasts about 20 hours, I charge it often. The case is bulky and does not fit in my bag. Overall happy.",
+     "date": "2026-09-13",
+     "helpful": 43
+    },
+    {
+     "author": "Diya",
+     "rating": 4,
+     "text": "Gifted to myself after exams. Clear vocals and excellent instrument separation. Wide soundstage and tight bass, studio quality sound. Would buy again.",
+     "date": "2026-10-12",
+     "helpful": 34
+    },
+    {
+     "author": "Aarav",
+     "rating": 5,
+     "text": "Premium build, metal headband feels sturdy and durable. Sound is incredibly detailed, I hear things in songs I never noticed. Not sure I would recommend.",
+     "date": "2026-08-09",
+     "helpful": 26
+    },
+    {
+     "author": "Rohan",
+     "rating": 2,
+     "text": "Expensive, the price is hard to justify for casual use. Battery only lasts about 20 hours, I charge it often.",
+     "date": "2026-10-01",
+     "helpful": 11
+    },
+    {
+     "author": "Riya",
+     "rating": 2,
+     "text": "Replaced my old pair with these. Heavy for commuting, my neck hurts after a long trip. The case is bulky and does not fit in my bag.",
+     "date": "2026-08-12",
+     "helpful": 46
+    },
+    {
+     "author": "Karan",
+     "rating": 5,
+     "text": "Plush cushions, very comfortable for long listening sessions. Best sound I have owned, worth every rupee for music.",
+     "date": "2026-11-22",
+     "helpful": 31
+    },
+    {
+     "author": "Karan",
+     "rating": 1,
+     "text": "Ordered after reading reviews. Battery only lasts about 20 hours, I charge it often. The case is bulky and does not fit in my bag. Packaging was fine.",
+     "date": "2026-10-21",
+     "helpful": 56
+    },
+    {
+     "author": "Kabir",
+     "rating": 4,
+     "text": "Premium build, metal headband feels sturdy and durable. Best sound I have owned, worth every rupee for music. Delivery was on time.",
+     "date": "2026-10-26",
+     "helpful": 46
+    }
+   ],
+   "history": [
+    [
+     "2026-09-29",
+     12990
+    ],
+    [
+     "2026-09-30",
+     12990
+    ],
+    [
+     "2026-10-01",
+     12990
+    ],
+    [
+     "2026-10-02",
+     12990
+    ],
+    [
+     "2026-10-03",
+     12990
+    ],
+    [
+     "2026-10-04",
+     12990
+    ],
+    [
+     "2026-10-05",
+     12259
+    ],
+    [
+     "2026-10-06",
+     12259
+    ],
+    [
+     "2026-10-07",
+     12259
+    ],
+    [
+     "2026-10-08",
+     12259
+    ],
+    [
+     "2026-10-09",
+     12259
+    ],
+    [
+     "2026-10-10",
+     12259
+    ],
+    [
+     "2026-10-11",
+     12259
+    ],
+    [
+     "2026-10-12",
+     12259
+    ],
+    [
+     "2026-10-13",
+     12259
+    ],
+    [
+     "2026-10-14",
+     12259
+    ],
+    [
+     "2026-10-15",
+     12259
+    ],
+    [
+     "2026-10-16",
+     12259
+    ],
+    [
+     "2026-10-17",
+     12259
+    ],
+    [
+     "2026-10-18",
+     12259
+    ],
+    [
+     "2026-10-19",
+     12259
+    ],
+    [
+     "2026-10-20",
+     12259
+    ],
+    [
+     "2026-10-21",
+     12259
+    ],
+    [
+     "2026-10-22",
+     12259
+    ],
+    [
+     "2026-10-23",
+     12259
+    ],
+    [
+     "2026-10-24",
+     12259
+    ],
+    [
+     "2026-10-25",
+     12259
+    ],
+    [
+     "2026-10-26",
+     12259
+    ],
+    [
+     "2026-10-27",
+     12259
+    ],
+    [
+     "2026-10-28",
+     12259
+    ],
+    [
+     "2026-10-29",
+     12259
+    ],
+    [
+     "2026-10-30",
+     12259
+    ],
+    [
+     "2026-10-31",
+     12259
+    ],
+    [
+     "2026-11-01",
+     12259
+    ],
+    [
+     "2026-11-02",
+     12259
+    ],
+    [
+     "2026-11-03",
+     12259
+    ],
+    [
+     "2026-11-04",
+     12259
+    ],
+    [
+     "2026-11-05",
+     11799
+    ],
+    [
+     "2026-11-06",
+     11799
+    ],
+    [
+     "2026-11-07",
+     11799
+    ],
+    [
+     "2026-11-08",
+     11799
+    ],
+    [
+     "2026-11-09",
+     11799
+    ],
+    [
+     "2026-11-10",
+     11709
+    ],
+    [
+     "2026-11-11",
+     11709
+    ],
+    [
+     "2026-11-12",
+     11709
+    ],
+    [
+     "2026-11-13",
+     11709
+    ],
+    [
+     "2026-11-14",
+     11709
+    ],
+    [
+     "2026-11-15",
+     11709
+    ],
+    [
+     "2026-11-16",
+     11709
+    ],
+    [
+     "2026-11-17",
+     11819
+    ],
+    [
+     "2026-11-18",
+     11819
+    ],
+    [
+     "2026-11-19",
+     11819
+    ],
+    [
+     "2026-11-20",
+     11819
+    ],
+    [
+     "2026-11-21",
+     11819
+    ],
+    [
+     "2026-11-22",
+     11819
+    ],
+    [
+     "2026-11-23",
+     11819
+    ],
+    [
+     "2026-11-24",
+     12169
+    ],
+    [
+     "2026-11-25",
+     12169
+    ],
+    [
+     "2026-11-26",
+     12169
+    ],
+    [
+     "2026-11-27",
+     12169
+    ],
+    [
+     "2026-11-28",
+     11990
+    ]
+   ],
+   "rating_count": 14
+  },
+  {
+   "product": "fbr2",
+   "store": "shopkart-demo",
+   "slug": "fitbeat-run-2",
+   "title": "FitBeat Run 2 Sports Earbuds (FBR-2) Sweatproof",
+   "price": 2499,
+   "delivery_fee": 0,
+   "delivery_days": 1,
+   "seller": "ShopKart Retail",
+   "seller_rating": 4.6,
+   "rating": 4.0,
+   "brand": "FitBeat",
+   "model": "FBR-2",
+   "category": "headphones",
+   "currency": "INR",
+   "url": "http://localhost:8000/demo-store/shopkart-demo/fitbeat-run-2.html",
+   "reviews": [
+    {
+     "author": "Neha",
+     "rating": 2,
+     "text": "Gifted to myself after exams. Not comfortable for long sitting sessions, ear hooks press. Battery lasts only about 6 hours.",
+     "date": "2026-09-14",
+     "helpful": 39
+    },
+    {
+     "author": "Kabir",
+     "rating": 5,
+     "text": "Second pair I have owned. Stays secure in my ears during runs and gym workouts. Sweat proof, survived months of daily gym sessions. Packaging was fine.",
+     "date": "2026-11-05",
+     "helpful": 15
+    },
+    {
+     "author": "Neha",
+     "rating": 1,
+     "text": "Second pair I have owned. Not comfortable for long sitting sessions, ear hooks press. Battery lasts only about 6 hours. Packaging was fine.",
+     "date": "2026-08-28",
+     "helpful": 55
+    },
+    {
+     "author": "Riya",
+     "rating": 5,
+     "text": "Sweat proof, survived months of daily gym sessions. Very durable, dropped them many times and they still work. Delivery was on time.",
+     "date": "2026-11-11",
+     "helpful": 34
+    },
+    {
+     "author": "Neha",
+     "rating": 5,
+     "text": "Using them for three weeks now. Very durable, dropped them many times and they still work. Good for the gym, the ear hooks are comfortable.",
+     "date": "2026-08-28",
+     "helpful": 25
+    },
+    {
+     "author": "Diya",
+     "rating": 3,
+     "text": "Replaced my old pair with these. Fine for the gym, but the sound and battery are average. Would buy again.",
+     "date": "2026-08-04",
+     "helpful": 27
+    },
+    {
+     "author": "Vikram",
+     "rating": 1,
+     "text": "Second pair I have owned. Calls echo and people cannot hear me clearly. Sound is thin with weak bass. Overall happy.",
+     "date": "2026-09-13",
+     "helpful": 2
+    },
+    {
+     "author": "Vikram",
+     "rating": 2,
+     "text": "Battery lasts only about 6 hours. Not comfortable for long sitting sessions, ear hooks press.",
+     "date": "2026-11-02",
+     "helpful": 37
+    },
+    {
+     "author": "Karan",
+     "rating": 5,
+     "text": "Ordered after reading reviews. Fit is great for workouts, never falls out. Stays secure in my ears during runs and gym workouts.",
+     "date": "2026-10-15",
+     "helpful": 42
+    },
+    {
+     "author": "Karan",
+     "rating": 1,
+     "text": "Replaced my old pair with these. Not comfortable for long sitting sessions, ear hooks press. Calls echo and people cannot hear me clearly. Would buy again.",
+     "date": "2026-10-24",
+     "helpful": 20
+    },
+    {
+     "author": "Isha",
+     "rating": 4,
+     "text": "Fit is great for workouts, never falls out. Stays secure in my ears during runs and gym workouts. Delivery was on time.",
+     "date": "2026-10-17",
+     "helpful": 35
+    },
+    {
+     "author": "Farhan",
+     "rating": 5,
+     "text": "Replaced my old pair with these. Very durable, dropped them many times and they still work. Fit is great for workouts, never falls out. Delivery was on time.",
+     "date": "2026-09-16",
+     "helpful": 9
+    },
+    {
+     "author": "Karan",
+     "rating": 4,
+     "text": "Gifted to myself after exams. Good for the gym, the ear hooks are comfortable. Sweat proof, survived months of daily gym sessions.",
+     "date": "2026-08-17",
+     "helpful": 32
+    },
+    {
+     "author": "Rohan",
+     "rating": 5,
+     "text": "Gifted to myself after exams. Stays secure in my ears during runs and gym workouts. Very durable, dropped them many times and they still work.",
+     "date": "2026-09-29",
+     "helpful": 34
+    }
+   ],
+   "history": [
+    [
+     "2026-09-29",
+     2599
+    ],
+    [
+     "2026-09-30",
+     2599
+    ],
+    [
+     "2026-10-01",
+     2599
+    ],
+    [
+     "2026-10-02",
+     2599
+    ],
+    [
+     "2026-10-03",
+     2599
+    ],
+    [
+     "2026-10-04",
+     2599
+    ],
+    [
+     "2026-10-05",
+     2599
+    ],
+    [
+     "2026-10-06",
+     2599
+    ],
+    [
+     "2026-10-07",
+     2599
+    ],
+    [
+     "2026-10-08",
+     2599
+    ],
+    [
+     "2026-10-09",
+     2599
+    ],
+    [
+     "2026-10-10",
+     2599
+    ],
+    [
+     "2026-10-11",
+     2599
+    ],
+    [
+     "2026-10-12",
+     2599
+    ],
+    [
+     "2026-10-13",
+     2599
+    ],
+    [
+     "2026-10-14",
+     2599
+    ],
+    [
+     "2026-10-15",
+     2599
+    ],
+    [
+     "2026-10-16",
+     2599
+    ],
+    [
+     "2026-10-17",
+     2599
+    ],
+    [
+     "2026-10-18",
+     2599
+    ],
+    [
+     "2026-10-19",
+     2599
+    ],
+    [
+     "2026-10-20",
+     2599
+    ],
+    [
+     "2026-10-21",
+     2599
+    ],
+    [
+     "2026-10-22",
+     2669
+    ],
+    [
+     "2026-10-23",
+     2689
+    ],
+    [
+     "2026-10-24",
+     2399
+    ],
+    [
+     "2026-10-25",
+     2399
+    ],
+    [
+     "2026-10-26",
+     2399
+    ],
+    [
+     "2026-10-27",
+     2639
+    ],
+    [
+     "2026-10-28",
+     2639
+    ],
+    [
+     "2026-10-29",
+     2639
+    ],
+    [
+     "2026-10-30",
+     2639
+    ],
+    [
+     "2026-10-31",
+     2469
+    ],
+    [
+     "2026-11-01",
+     2469
+    ],
+    [
+     "2026-11-02",
+     2469
+    ],
+    [
+     "2026-11-03",
+     2469
+    ],
+    [
+     "2026-11-04",
+     2469
+    ],
+    [
+     "2026-11-05",
+     2469
+    ],
+    [
+     "2026-11-06",
+     2469
+    ],
+    [
+     "2026-11-07",
+     2469
+    ],
+    [
+     "2026-11-08",
+     2469
+    ],
+    [
+     "2026-11-09",
+     2469
+    ],
+    [
+     "2026-11-10",
+     2469
+    ],
+    [
+     "2026-11-11",
+     2469
+    ],
+    [
+     "2026-11-12",
+     2469
+    ],
+    [
+     "2026-11-13",
+     2719
+    ],
+    [
+     "2026-11-14",
+     2719
+    ],
+    [
+     "2026-11-15",
+     2719
+    ],
+    [
+     "2026-11-16",
+     2399
+    ],
+    [
+     "2026-11-17",
+     2399
+    ],
+    [
+     "2026-11-18",
+     2469
+    ],
+    [
+     "2026-11-19",
+     2479
+    ],
+    [
+     "2026-11-20",
+     2479
+    ],
+    [
+     "2026-11-21",
+     2479
+    ],
+    [
+     "2026-11-22",
+     2479
+    ],
+    [
+     "2026-11-23",
+     2479
+    ],
+    [
+     "2026-11-24",
+     2479
+    ],
+    [
+     "2026-11-25",
+     2479
+    ],
+    [
+     "2026-11-26",
+     2479
+    ],
+    [
+     "2026-11-27",
+     2479
+    ],
+    [
+     "2026-11-28",
+     2499
+    ]
+   ],
+   "rating_count": 14
+  },
+  {
+   "product": "fbr2",
+   "store": "buybazaar-demo",
+   "slug": "fitbeat-fbr2-earbuds",
+   "title": "FitBeat FBR2 Run Earbuds for Gym and Running",
+   "price": 2299,
+   "delivery_fee": 0,
+   "delivery_days": 6,
+   "seller": "QuickDeals",
+   "seller_rating": 3.6,
+   "rating": 4.8,
+   "suspicious": true,
+   "brand": "FitBeat",
+   "model": "FBR-2",
+   "category": "headphones",
+   "currency": "INR",
+   "url": "http://localhost:8000/demo-store/buybazaar-demo/fitbeat-fbr2-earbuds.html",
+   "reviews": [
+    {
+     "author": "Vikram",
+     "rating": 1,
+     "text": "Second pair I have owned. Not comfortable for long sitting sessions, ear hooks press. Calls echo and people cannot hear me clearly.",
+     "date": "2026-09-28",
+     "helpful": 16
+    },
+    {
+     "author": "Kabir",
+     "rating": 2,
+     "text": "Not comfortable for long sitting sessions, ear hooks press. Battery lasts only about 6 hours. Think before buying.",
+     "date": "2026-09-30",
+     "helpful": 60
+    },
+    {
+     "author": "Farhan",
+     "rating": 5,
+     "text": "My brother recommended them. Good for the gym, the ear hooks are comfortable. Very durable, dropped them many times and they still work. Packaging was fine.",
+     "date": "2026-08-09",
+     "helpful": 19
+    },
+    {
+     "author": "Priya",
+     "rating": 4,
+     "text": "Second pair I have owned. Fit is great for workouts, never falls out. Good for the gym, the ear hooks are comfortable.",
+     "date": "2026-09-13",
+     "helpful": 18
+    },
+    {
+     "author": "Vikram",
+     "rating": 3,
+     "text": "Bought these last month. Fine for the gym, but the sound and battery are average.",
+     "date": "2026-11-24",
+     "helpful": 36
+    },
+    {
+     "author": "Sana",
+     "rating": 2,
+     "text": "Replaced my old pair with these. Sound is thin with weak bass. Calls echo and people cannot hear me clearly. Packaging was fine.",
+     "date": "2026-09-09",
+     "helpful": 51
+    },
+    {
+     "author": "Meera",
+     "rating": 5,
+     "text": "Sweat proof, survived months of daily gym sessions. Very durable, dropped them many times and they still work. Think before buying.",
+     "date": "2026-08-02",
+     "helpful": 40
+    },
+    {
+     "author": "Rohan",
+     "rating": 1,
+     "text": "Calls echo and people cannot hear me clearly. Battery lasts only about 6 hours. Not sure I would recommend.",
+     "date": "2026-11-14",
+     "helpful": 58
+    },
+    {
+     "author": "Priya",
+     "rating": 4,
+     "text": "Got them in a sale. Fit is great for workouts, never falls out. Sweat proof, survived months of daily gym sessions.",
+     "date": "2026-09-19",
+     "helpful": 32
+    },
+    {
+     "author": "Neha",
+     "rating": 3,
+     "text": "Gifted to myself after exams. Fine for the gym, but the sound and battery are average.",
+     "date": "2026-08-22",
+     "helpful": 55
+    },
+    {
+     "author": "Aditya",
+     "rating": 4,
+     "text": "Got them in a sale. Stays secure in my ears during runs and gym workouts. Fit is great for workouts, never falls out. Delivery was on time.",
+     "date": "2026-08-09",
+     "helpful": 51
+    },
+    {
+     "author": "Meera",
+     "rating": 5,
+     "text": "My brother recommended them. Very durable, dropped them many times and they still work. Good for the gym, the ear hooks are comfortable. Not sure I would recommend.",
+     "date": "2026-08-31",
+     "helpful": 14
+    },
+    {
+     "author": "Farhan",
+     "rating": 5,
+     "text": "Second pair I have owned. Good for the gym, the ear hooks are comfortable. Very durable, dropped them many times and they still work. Would buy again.",
+     "date": "2026-08-01",
+     "helpful": 44
+    },
+    {
+     "author": "Neha",
+     "rating": 4,
+     "text": "Bought these last month. Fit is great for workouts, never falls out. Stays secure in my ears during runs and gym workouts. Overall happy.",
+     "date": "2026-09-23",
+     "helpful": 7
+    },
+    {
+     "author": "Meera",
+     "rating": 5,
+     "text": "Super product, must buy!",
+     "date": "2026-11-19",
+     "helpful": 0
+    },
+    {
+     "author": "Anaya",
+     "rating": 5,
+     "text": "Super product, must buy!",
+     "date": "2026-11-18",
+     "helpful": 0
+    },
+    {
+     "author": "Aditya",
+     "rating": 5,
+     "text": "Super product must buy!!",
+     "date": "2026-11-19",
+     "helpful": 0
+    },
+    {
+     "author": "Priya",
+     "rating": 5,
+     "text": "Superb product, must buy",
+     "date": "2026-11-18",
+     "helpful": 0
+    },
+    {
+     "author": "Anaya",
+     "rating": 5,
+     "text": "Super product must buy!!",
+     "date": "2026-11-19",
+     "helpful": 0
+    },
+    {
+     "author": "Rohan",
+     "rating": 5,
+     "text": "Super product must buy!!",
+     "date": "2026-11-18",
+     "helpful": 0
+    },
+    {
+     "author": "Meera",
+     "rating": 5,
+     "text": "Super product must buy!!",
+     "date": "2026-11-19",
+     "helpful": 0
+    },
+    {
+     "author": "Riya",
+     "rating": 5,
+     "text": "Super product must buy!!",
+     "date": "2026-11-18",
+     "helpful": 0
+    },
+    {
+     "author": "Diya",
+     "rating": 5,
+     "text": "Superb product, must buy",
+     "date": "2026-11-19",
+     "helpful": 0
+    }
+   ],
+   "history": [
+    [
+     "2026-09-29",
+     2399
+    ],
+    [
+     "2026-09-30",
+     2399
+    ],
+    [
+     "2026-10-01",
+     2399
+    ],
+    [
+     "2026-10-02",
+     2399
+    ],
+    [
+     "2026-10-03",
+     2409
+    ],
+    [
+     "2026-10-04",
+     2409
+    ],
+    [
+     "2026-10-05",
+     2409
+    ],
+    [
+     "2026-10-06",
+     2409
+    ],
+    [
+     "2026-10-07",
+     2409
+    ],
+    [
+     "2026-10-08",
+     2409
+    ],
+    [
+     "2026-10-09",
+     2409
+    ],
+    [
+     "2026-10-10",
+     2409
+    ],
+    [
+     "2026-10-11",
+     2409
+    ],
+    [
+     "2026-10-12",
+     2409
+    ],
+    [
+     "2026-10-13",
+     2409
+    ],
+    [
+     "2026-10-14",
+     2409
+    ],
+    [
+     "2026-10-15",
+     2439
+    ],
+    [
+     "2026-10-16",
+     2439
+    ],
+    [
+     "2026-10-17",
+     2439
+    ],
+    [
+     "2026-10-18",
+     2439
+    ],
+    [
+     "2026-10-19",
+     2429
+    ],
+    [
+     "2026-10-20",
+     2429
+    ],
+    [
+     "2026-10-21",
+     2429
+    ],
+    [
+     "2026-10-22",
+     2429
+    ],
+    [
+     "2026-10-23",
+     2429
+    ],
+    [
+     "2026-10-24",
+     2429
+    ],
+    [
+     "2026-10-25",
+     2429
+    ],
+    [
+     "2026-10-26",
+     2469
+    ],
+    [
+     "2026-10-27",
+     2469
+    ],
+    [
+     "2026-10-28",
+     2469
+    ],
+    [
+     "2026-10-29",
+     2469
+    ],
+    [
+     "2026-10-30",
+     2469
+    ],
+    [
+     "2026-10-31",
+     2469
+    ],
+    [
+     "2026-11-01",
+     2159
+    ],
+    [
+     "2026-11-02",
+     2159
+    ],
+    [
+     "2026-11-03",
+     2159
+    ],
+    [
+     "2026-11-04",
+     2159
+    ],
+    [
+     "2026-11-05",
+     2159
+    ],
+    [
+     "2026-11-06",
+     2429
+    ],
+    [
+     "2026-11-07",
+     2429
+    ],
+    [
+     "2026-11-08",
+     2429
+    ],
+    [
+     "2026-11-09",
+     2429
+    ],
+    [
+     "2026-11-10",
+     2429
+    ],
+    [
+     "2026-11-11",
+     2429
+    ],
+    [
+     "2026-11-12",
+     2339
+    ],
+    [
+     "2026-11-13",
+     2339
+    ],
+    [
+     "2026-11-14",
+     2439
+    ],
+    [
+     "2026-11-15",
+     2439
+    ],
+    [
+     "2026-11-16",
+     2439
+    ],
+    [
+     "2026-11-17",
+     2439
+    ],
+    [
+     "2026-11-18",
+     2439
+    ],
+    [
+     "2026-11-19",
+     2329
+    ],
+    [
+     "2026-11-20",
+     2329
+    ],
+    [
+     "2026-11-21",
+     2329
+    ],
+    [
+     "2026-11-22",
+     2329
+    ],
+    [
+     "2026-11-23",
+     2329
+    ],
+    [
+     "2026-11-24",
+     2189
+    ],
+    [
+     "2026-11-25",
+     2189
+    ],
+    [
+     "2026-11-26",
+     2259
+    ],
+    [
+     "2026-11-27",
+     2259
+    ],
+    [
+     "2026-11-28",
+     2299
+    ]
+   ],
+   "rating_count": 23
+  }
+ ]
+}

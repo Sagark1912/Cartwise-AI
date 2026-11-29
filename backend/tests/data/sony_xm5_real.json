@@ -1,0 +1,23 @@
+{
+ "_note": "Fields as read by CartWise's page readers from the real store pages on 2026-11-29 (subset). Used only to test matching; the live demo reads the pages themselves.",
+ "listings": [
+  {"key": "croma_black", "store": "croma.com", "url": "https://www.croma.com/sony-wh-1000xm5-bluetooth-headphone-with-mic-auto-noise-cancellation-optimizer-over-ear-black-/p/262565",
+   "title": "SONY WH-1000XM5 Bluetooth Headphone with Mic (Auto Noise Cancellation Optimizer, Over Ear, Black)",
+   "brand": "Sony", "model": "WH-1000XM5", "price": 24990, "list_price": 34990,
+   "specs": {"Brand": "Sony", "Model Series": "WH-1000XM5", "Model Number": "WH-1000XM5", "Brand Color": "Black"}},
+  {"key": "rd_black", "store": "reliancedigital.in", "url": "https://www.reliancedigital.in/product/sony-wh-1000xm5-bluetooth-headphone-with-30-hours-battery-life-black-l88xiz",
+   "title": "Sony WH-1000XM5 Wireless Industry Leading Active Noise Cancelling Headphones with Mic with Auto Noise Cancelling Optimizer, 8 Mics for Crystal Clear Hands-Free Calling, Google Fast Pair, Swift Pair, and Alexa Voice Control, Black",
+   "brand": "Sony", "model": "WH-1000XM5", "price": 24990, "list_price": 34990,
+   "specs": {"Item Code": "493179246", "Brand": "Sony", "Model": "WH-1000XM5", "Colour": "Black"}, "identifiers": {"rd_sku": "493179246"}},
+  {"key": "amazon_blue", "store": "amazon.in", "url": "https://www.amazon.in/dp/B0BZP2H373",
+   "title": "Sony WH-1000XM5 Best Active Noise Cancelling Wireless Bluetooth Over Ear Headphones with Mic for Clear Calling,Battery Life 30 Hours-Mid Night Blue",
+   "brand": "Sony", "model": "WH1000XM5/LMIN", "price": 24989, "list_price": 34990,
+   "specs": {"Model Number": "WH1000XM5/LMIN", "Colour": "WH-1000XM5, Mid Night Blue"}},
+  {"key": "flipkart_unknown_colour", "store": "flipkart.com", "url": "https://www.flipkart.com/sony-wh-1000xm5-wireless-noise-cancellation-ai-reduction-bluetooth/p/itm7f07dcc?pid=ACCHGBCB34ATPVM7",
+   "title": "SONY WH-1000XM5 Wireless Noise Cancellation with AI Noise Reduction, Bluetooth",
+   "brand": "Sony", "price": 24989, "list_price": 34990, "specs": {}},
+  {"key": "croma_xm6", "store": "croma.com", "url": "https://www.croma.com/sony-1000x-series-wh-1000xm6-bluetooth-headphone-with-mic-adaptive-noise-cancellation-over-ear-black-/p/319022",
+   "title": "SONY 1000X Series WH-1000XM6 Bluetooth Headphone with Mic (Adaptive Noise Cancellation, Over Ear, Black)",
+   "brand": "Sony", "model": "WH-1000XM6", "price": 37990, "specs": {"Model Number": "WH-1000XM6"}}
+ ]
+}

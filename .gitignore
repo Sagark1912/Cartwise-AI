@@ -1,0 +1,16 @@
+backend/.venv/
+# secrets: never commit
+.env
+**/.env
+backend/.env
+# local databases and backups
+backend/data/
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+backend/tests/test.db*
+__pycache__/
+.pytest_cache/
+
+DEMO_CHECKLIST.md
+JUDGES_GUIDE.md

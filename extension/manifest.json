@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "CartWise AI",
+  "version": "0.3.0",
+  "description": "On any shopping site: compare prices across stores, see price history and review insights, and get a recommendation that fits why you're buying.",
+  "permissions": ["sidePanel", "storage"],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "sidepanel/index.html" },
+  "action": { "default_title": "Open CartWise AI" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "exclude_matches": [
+        "*://*.google.com/*", "*://*.youtube.com/*", "*://mail.google.com/*",
+        "*://*.facebook.com/*", "*://*.instagram.com/*", "*://*.whatsapp.com/*",
+        "*://*.linkedin.com/*", "*://*.x.com/*", "*://*.twitter.com/*",
+        "*://*.github.com/*", "*://claude.ai/*", "*://*.anthropic.com/*",
+        "http://localhost:8000/dev/*", "http://localhost:8000/docs*"
+      ],
+      "js": [
+        "content/adapters/base.js",
+        "content/adapters/demo.js",
+        "content/adapters/amazon.js",
+        "content/adapters/flipkart.js",
+        "content/adapters/croma.js",
+        "content/adapters/reliance.js",
+        "content/adapters/generic.js",
+        "content/search.js",
+        "content/widget.js",
+        "content/detect.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["sidepanel/*", "report/*", "icons/*"], "matches": ["http://*/*", "https://*/*"] }
+  ]
+}
